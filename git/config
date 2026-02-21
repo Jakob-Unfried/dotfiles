@@ -43,3 +43,5 @@
 
 [mailmap]
   file = ~/.dotfiles/git/mailmap
+[status]
+	relativePaths = true
