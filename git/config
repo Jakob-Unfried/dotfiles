@@ -4,7 +4,7 @@
   path = ~/.dotfiles/git/local_config
 
 [user]
-  email = jakob.unfried@tum.de
+  email = unfriedjakob@gmail.com
   name = Jakob Unfried
 
 [github]
